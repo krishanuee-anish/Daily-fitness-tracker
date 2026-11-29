@@ -7,6 +7,8 @@ Daily Fitness Tracker and weight-loss Journey
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#172554">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icon-192.png">
 <title>Daily Fitness Tracker</title>
 <style>
 *{box-sizing:border-box}
@@ -40,6 +42,13 @@ button{border:0;border-radius:11px;padding:13px 16px;font-size:15px;font-weight:
 footer{text-align:center;color:#64748b;font-size:12px;padding:10px 20px 30px}
 </style>
 </head>
+  <script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./sw.js");
+  });
+}
+</script>
 <body>
 <header>
   <h1>My Daily Fitness</h1>
