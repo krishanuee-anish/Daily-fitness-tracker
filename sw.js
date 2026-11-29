@@ -3,9 +3,7 @@ const CACHE_NAME = "daily-fitness-v1";
 const APP_FILES = [
   "./",
   "./index.html",
-  "./manifest.webmanifest",
-  "./icon-192.png",
-  "./icon-512.png"
+  "./manifest.webmanifest"
 ];
 
 self.addEventListener("install", event => {
